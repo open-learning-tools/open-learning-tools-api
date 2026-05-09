@@ -1,0 +1,19 @@
+[project]
+name = "open-learning-tools-api"
+version = "0.1.0"
+description = ""
+authors = []
+dependencies = [
+    
+    
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.entry-points."api_core.installed_apps"]
+open_learning_tools_api = "open_learning_tools_api.installed_apps:get_installed_apps"
+
+[project.entry-points."api_core.settings"]
+open_learning_tools_api = "open_learning_tools_api.settings"
