@@ -6,7 +6,7 @@
   "variables": {
     "name_snake": "open_learning_tools_api",
     "name_pretty": "Open Learning Tools API",
-    "github_user": "gabemontague",
+    "github_user": "open-learning-tools",
     "marketing_description": "Open source learning tools unified by local SSO and xAPI activity tracking.",
     "with_frontend": true,
     "with_github": false,
@@ -21,5 +21,8 @@
     "cdn_base_url": "https://cdn.openbase.app/open-learning-tools/",
     "apps": "\"open_learning_tools_api.open_learning_tools\"",
     "name_kebab": "open-learning-tools-api"
-  }
+  },
+  "children": [
+    "open_learning_tools_api/open_learning_tools"
+  ]
 }
